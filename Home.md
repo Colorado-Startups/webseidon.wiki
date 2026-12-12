@@ -8,7 +8,7 @@ Welcome to the visual Wiki for **Webseidon** (`web-SY-dun`), the open-source Col
 
 ```mermaid
 flowchart LR
-  U["Founder or Builder"] --> PRO["Webseidon App ($99 Store App)"]
+  U["Founder or Builder"] --> PRO["Webseidon App (Desktop Companion)"]
   U --> CLI["Open-Source Starter & Plugin (Free Apache-2.0)"]
   PRO --> CF["Cloudflare Workers + Static Assets ($0 Free Tier)"]
   CLI --> CF
@@ -35,6 +35,7 @@ flowchart LR
 | [Starter and Remote MCP](Starter-MCP) | Astro 7 starter layout and Streamable HTTP JSON-RPC 2.0 `/mcp` tools |
 | [Brand and AI Provenance](Brand-and-AI) | `#001970` ink floor, `navy_point.py`, `check_glb.py`, IPTC XMP, AI disclosures |
 | [Troubleshooting](Troubleshooting) | Pre-merge gates, dash checks, CSP blocks, and GLB verification |
+| [Ecosystem Alignment](Ecosystem-Alignment) | Free Linux OSS, 13-surface MCP (`server.json`), lifted AI rules, TS 100% ([`#16`](https://github.com/Colorado-Startups/webseidon/issues/16)) |
 
 ## Next-Session Pickup Sequence
 
@@ -51,3 +52,4 @@ flowchart LR
 | 1 | [`#4`](https://github.com/Colorado-Startups/webseidon/issues/4) | `P2` | Ready | Pull live Lighthouse + Cloudflare Web Analytics telemetry into Boss Audit 4 |
 | 2 | [`#5`](https://github.com/Colorado-Startups/webseidon/issues/5) | `P2` | Ready | Add Workers Preview URL tool to `/mcp` for pre-merge AI visual verification |
 | 3 | [`#6`](https://github.com/Colorado-Startups/webseidon/issues/6) | `P3` | Ready | Publish `@coloradostartups/webseidon` create CLI + `.webseidon/harbor.json` exporter |
+| 4 | [`#16`](https://github.com/Colorado-Startups/webseidon/issues/16) | `P1` | Ready | [Ecosystem Alignment](Ecosystem-Alignment): 13-surface MCP + `server.json` + TS 100% |

@@ -8,7 +8,7 @@ Webseidon sits alongside **Legallas** (legal docs) and **Linken** (LinkedIn work
 flowchart TD
   B["Colorado-Startups/brand (Tokens, Navy Floor, Social Card)"] --> W["Colorado-Startups/website (/webseidon-app/, /agents/)"]
   B --> WEB["Colorado-Startups/webseidon (Apache-2.0 Engine, Starter, /mcp, Harbor)"]
-  WEB --> PRO["Colorado-Startups/webseidon-pro (Private Tauri 2 $99 Mac & MS Store App)"]
+  WEB --> PRO["Colorado-Startups/webseidon-pro (Private Tauri 2 Desktop Companion)"]
   LP["Colorado-Startups/linken-pro (Shared store-build.yml CI)"] --> PRO
   WPRV["Colorado-Startups/website-private (DNS & OAuth Ops Records)"] --> W
 ```
