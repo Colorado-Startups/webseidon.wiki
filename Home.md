@@ -40,7 +40,7 @@ flowchart LR
 | Contract | Rule |
 |---|---|
 | Public release | Free Linux AppImage/deb plus open-source engine, CLI and starter; see [releases](https://github.com/Colorado-Startups/webseidon/releases) |
-| Pairing | Generated configurations for 13+ surfaces are not proof that every client/version is tested; require an actual tool call |
+| Pairing | Generated AI app configs are not proof that every client/version is tested; require an actual tool call |
 | Provider accounts | Guide account creation and automate permitted configuration after authorization; account holders retain identity, consent and billing decisions |
 | Direct MCP | Required independently of marketplace or directory listing approval |
 | OpenAI directory | Identity/Persona-based submission is declined by owner policy, not completed; direct MCP support remains |
@@ -65,13 +65,3 @@ flowchart LR
 | Tracking | Session-sized feature, improvement and refactor mini-plans on Board #28; bounded defects in Issues; handoffs here. Define outcome, scope, dependencies and testable acceptance. Keep complex defects in Issues with linked refactor prerequisites; follow [agent workflow](https://github.com/Colorado-Startups/webseidon/blob/main/AGENTS.md) |
 | Shipping | Branch, draft PR, local gates, green CI, fresh independent head-SHA review, squash merge and live verification |
 | Cleanup | Consolidate useful facts, confirm exact irreversible targets, delete superseded records and verify references; never archive |
-
-## Canonical Character Art (Brand Decision 141)
-
-| Asset | Canonical Source |
-| --- | --- |
-| Portrait (`512x512` Web) | ![Webseidon](https://coloradostartups.org/art/avatars/webseidon.png) ([`coloradostartups.org/art/avatars/webseidon.png`](https://coloradostartups.org/art/avatars/webseidon.png)) |
-| Master (`1024x1024` PNG) | [`character-kit/avatars/webseidon-1024.png`](https://github.com/Colorado-Startups/character-kit/blob/main/avatars/webseidon-1024.png) |
-| Wide Brand Card (`1280x640`) | [`brand/dist/social/webseidon.jpg`](https://github.com/Colorado-Startups/brand/blob/main/dist/social/webseidon.jpg) |
-
-**Sync rule:** `Colorado-Startups/brand` owns wide cards, keeper stills, and Rive scenes; `Colorado-Startups/character-kit` owns `512`/`1024` gold-octagon avatars and SHA-256 `avatars/manifest.json`. Unified `docs/webseidon-icon.png`, `game/public/assets/webseidon-icon.png`, and `plugin/assets/webseidon-icon.png` to the canonical gold-octagon avatar (`webseidon#79`).
